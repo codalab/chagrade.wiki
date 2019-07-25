@@ -85,6 +85,8 @@ py.test
 
 # Specific Instructions for Github Integration Branch:
 
+*Note:* This branch is still under development, and will receive updates/changes fairly frequently.
+
 You will need to create an OAuth2 application on Github to communicate with:
 https://developer.github.com/apps/building-oauth-apps/creating-an-oauth-app/
 
