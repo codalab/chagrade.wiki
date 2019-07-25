@@ -6,8 +6,10 @@ External Requirements: AWS Storage Bucket, SendGrid Account (Optional: Email)
 https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-using-the-convenience-script
 
 - Add your user to Docker's group and re-login:
-`sudo usermod -aG docker <your_username>`
-`exit`
+```
+sudo usermod -aG docker <your_username>
+exit
+```
 
 - Verify Docker works:
 `docker run hello-world`
