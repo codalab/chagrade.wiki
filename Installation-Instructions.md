@@ -1,7 +1,5 @@
 # Chagrade install instructions
 
-Requirements: Git/Docker/Docker-compose
-
 External Requirements: AWS Storage Bucket, SendGrid Account (Optional: Email)
 
 - Install Docker:
