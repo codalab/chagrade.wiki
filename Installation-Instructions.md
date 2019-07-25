@@ -2,7 +2,7 @@
 
 Requirements: Git/Docker/Docker-compose
 
-Requirements 3rd Party: AWS Storage Bucket, SendGrid Account (Optional: Email)
+External Requirements: AWS Storage Bucket, SendGrid Account (Optional: Email)
 
 - Install Docker:
 https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-using-the-convenience-script
