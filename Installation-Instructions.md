@@ -92,6 +92,7 @@ The callback URL should be configured as `http://<domain/ip-you-are-serving-chag
 If you are serving on a different port than port 80 (Regular HTTP), then you must specify it here as well.
 
 - From git, checkout the branch `github_social_auth`
+
 `git checkout github_social_auth`
 
 - Open up the .env for editing again and add these two variables, corresponding to the secret/key of your Github Oauth Application:
